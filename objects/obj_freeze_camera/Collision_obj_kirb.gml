@@ -10,7 +10,7 @@ instance_create_depth(x, ypos, 0, obj_camera_control)
 
 if (instance_exists(obj_camera_control)) {
     obj_camera_control.target_y = ypos; 
-    obj_camera_control.is_lerping_y = true;
+    obj_camera_control.larping = true;
 }
 
 if (boss_trig)

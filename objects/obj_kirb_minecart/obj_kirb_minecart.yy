@@ -19,8 +19,8 @@
   "name":"obj_kirb_minecart",
   "overriddenProperties":[],
   "parent":{
-    "name":"Kirby",
-    "path":"folders/Objects/Kirby.yy",
+    "name":"Vehicles",
+    "path":"folders/Objects/Kirby/Vehicles.yy",
   },
   "parentObjectId":null,
   "persistent":false,

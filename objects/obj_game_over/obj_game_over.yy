@@ -9,8 +9,8 @@
   "name":"obj_game_over",
   "overriddenProperties":[],
   "parent":{
-    "name":"ZA WORUDO",
-    "path":"folders/Objects/ZA WORUDO.yy",
+    "name":"Game Over",
+    "path":"folders/Objects/Game Over.yy",
   },
   "parentObjectId":null,
   "persistent":false,

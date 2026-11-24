@@ -1,3 +1,8 @@
+var key_left = keyboard_check_pressed(vk_left) || gamepad_button_check_pressed(0, gp_padl);
+var key_right = keyboard_check_pressed(vk_right) || gamepad_button_check_pressed(0, gp_padr);
+var key_stop = keyboard_check_pressed(vk_space) || gamepad_button_check_pressed(0, gp_face3);
+var key_exit = keyboard_check_pressed(ord("Z")) || gamepad_button_check_pressed(0, gp_face1);
+
 vsp += grv
 
 hsp = spd
@@ -45,28 +50,43 @@ y += vsp
 
 if (hsp != 0) image_xscale = sign(hsp)
 
+//Kys <- (know your strengths)
+if (key_stop) {
+	spd = 0
+}
+
+if (key_left)
+{
+	if (kirb_inside) && (spd >= -spd_max) 
+	{
+		spd -= 0.5
+	}
+}
+
+if (key_right)
+{
+	if (kirb_inside) && (spd <= spd_max) 
+	{
+		spd += 0.5
+	}
+}
+
+if (key_exit)
+{
+	if (kirb_inside = true)
+	{
+		kirb_inside = false;
+		view_set_visible(1, false)
+		sprite_index = spr_kirb_minecart_empty
+		instance_create_depth(x, y, 0, obj_kirb)
+		alarm[0] = 40
+	}
+}
+
 //Hurt
 if ((place_meeting(x, y, par_enemy)) || (place_meeting(x, y, par_hazard))) && (can_hurt) && (global.hp > 0)
 {
-	switch (global.powerup)
-	{
-		case 1:
-			instance_create_depth(x, y, 0, obj_star_fire)
-			with obj_flamethrower instance_destroy()
-		break;
-		
-		case 2:
-			instance_create_depth(x, y, 0, obj_star_cutter)
-		break;
-		
-		case 3:
-			instance_create_depth(x, y, 0, obj_star_bomb)
-		break;
-		
-		case 4:
-			instance_create_depth(x, y, 0, obj_star_sword)
-		break;
-	}
+	get_ability_stars();
 	
 	global.powerup = 0;
 	vsp = -3;

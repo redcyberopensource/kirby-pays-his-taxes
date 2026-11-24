@@ -13,7 +13,7 @@
   "name":"bgm_world_1_2",
   "parent":{
     "name":"World 1",
-    "path":"folders/Sounds/BGM/World 1.yy",
+    "path":"folders/Sounds/BGM/Main Worlds/World 1.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

@@ -1,3 +1,5 @@
+var key_jump = keyboard_check_pressed(ord("Z")) || gamepad_button_check_pressed(0, gp_face1)
+
 vsp += grv
 
 hsp = spd
@@ -44,6 +46,11 @@ if (place_meeting(x, y+vsp, obj_solid))
 y += vsp
 
 if (hsp != 0) image_xscale = sign(hsp)
+
+if (key_jump)
+{
+	if ((kirb_inside) && ((place_meeting(x, y+1, obj_solid)) || infinite_jump = true)) vsp = -7
+}
 
 //Hurt
 if ((place_meeting(x, y, par_enemy)) || (place_meeting(x, y, par_hazard))) && (can_hurt) && (global.hp > 0)

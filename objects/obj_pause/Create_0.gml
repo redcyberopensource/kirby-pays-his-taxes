@@ -1,6 +1,12 @@
-paused = false;
 pause_surf = -1
 pause_surf_buffer = -1
+
+if (instance_number(object_index) > 1) {
+    instance_destroy();
+    exit;
+}
+
+paused = false;
 
 res_w = 640;
 res_h = 480;

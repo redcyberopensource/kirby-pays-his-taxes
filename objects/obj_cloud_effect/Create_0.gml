@@ -9,7 +9,7 @@ area_h = 200 - y;           // runs to the bottom of the room
 tile_px = 512;       // size of one cloud tile in pixels at the near edge (bigger = bigger clouds)
 horizon = 0.12;      // 0.05..0.5, lower = stronger perspective / more squashed far edge
 depth_tiles = 1.2;   // how stretched the clouds are front to back (lower = more stretched)
-fade_power = 0.7;    // how quickly the far edge fades out (higher = fades more)
+fade_power = 0.3;    // how quickly the far edge fades out (higher = fades more)
 strips = 48;         // more = smoother perspective
 
 // ---- Scrolling ----

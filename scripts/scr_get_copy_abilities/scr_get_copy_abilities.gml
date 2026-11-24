@@ -615,6 +615,162 @@ if (mouth_full = false) && (!float)
 			//ts was so easy to code
 		
 		break;
+		
+		case 10://Fighter(Ryu)
+			
+			//ts is not so easy to code		
+//						^
+//                      |
+			//ok nvm dont listen to him
+			
+			//Shoryuken//
+			if (key_action_pressed) && (!float) && (key_up) && (can_use_ability)
+			{
+				can_turn = false;
+				can_move = false;
+				can_float = false;
+				can_use_ability = false
+				image_index = 0;
+				//grv = 0.1;
+				vsp = (-10 * (sign(grv)));
+				instance_create_depth(x, y, 0, obj_fighter_shoryuken_hit)
+				spr_idle = spr_kirb_fighter_shoryuken;
+				spr_fall = spr_kirb_fighter_shoryuken;
+				spr_jump = spr_kirb_fighter_shoryuken;
+				spr_run = spr_kirb_fighter_shoryuken;
+				spr_walk = spr_kirb_fighter_shoryuken;
+				alarm[0] = 42;
+			}
+			
+			//Hadouken
+			if (key_action_pressed && (key_down) && (!float) && (place_meeting(x, y+1, obj_solid)) && (can_use_ability))
+			{
+				can_turn = false;
+				can_move = false;
+				can_float = false;
+				image_index = 0;
+				spr_idle = spr_kirb_fighter_hadouken;
+				spr_fall = spr_kirb_fighter_hadouken;
+				spr_jump = spr_kirb_fighter_hadouken;
+				spr_run = spr_kirb_fighter_hadouken;
+				spr_walk = spr_kirb_fighter_hadouken;
+				alarm[2] = 12;
+				alarm[0] = 28;
+			}
+			
+			//Punch
+			if (key_action) && (!float) && (can_use_ability) && (place_meeting(x, y+1, obj_solid)) && (!fighter_punch) && !(key_left || key_right) && (!key_down)
+			{
+				fighter_punch = true;
+			}
+			if (key_action_pressed) && (fighter_punch)
+			{
+				instance_create_depth(x, y, 0, obj_fighter_punch_part)
+			}
+			if (fighter_punch)
+			{
+				can_use_ability = false;
+				can_move = false
+				sprite_index = spr_kirb_fighter_punch;
+				spr_idle = spr_kirb_fighter_punch;
+				spr_fall = spr_kirb_fighter_punch;
+				spr_jump = spr_kirb_fighter_punch;
+				spr_run = spr_kirb_fighter_punch;
+				spr_walk = spr_kirb_fighter_punch;
+			}
+			if (!key_action) && (fighter_punch)
+			{
+				fighter_punch = false;
+				instance_destroy(obj_fighter_punch_part)
+				alarm[0] = 2
+			}
+			
+			//Jump Kickback Whip around and Spin
+			if (dash_counter >= 2) && (key_action_pressed) && (!float) && (can_use_ability)  && (!fighter_spin) && (!place_meeting(x, y+1, obj_solid))
+			{
+				fighter_spin = true;
+				image_index = 0;
+				alarm[0] = 36
+				vsp = 0;
+				grv = 0;
+				can_move = false;
+				can_jump = false;
+				can_turn = false;
+				can_float = false;
+			}
+			
+			if (fighter_spin) //&& (!place_meeting(x+sign(hsp), y, obj_solid))
+			{
+				sprite_index = spr_kirb_fighter_spin;
+				spr_idle = spr_kirb_fighter_spin;
+				spr_fall = spr_kirb_fighter_spin;
+				spr_jump = spr_kirb_fighter_spin;
+				spr_run = spr_kirb_fighter_spin;
+				spr_walk = spr_kirb_fighter_spin;
+				acc = 0.2
+				hsp = 10*image_xscale
+			}
+			
+			if (fighter_spin) && (place_meeting(x+sign(hsp), y, obj_solid))
+			{
+				fighter_spin = false
+				hsp = -5*image_xscale
+				//vsp = -4 * (sign(current_grv))
+				spr_jump = spr_fall_default;
+				spr_fall = spr_fall_default;
+				spr_idle = spr_idle_default;
+				spr_walk = spr_walk_default;
+				spr_run = spr_run_default;
+				
+				alarm[0] = 5
+			}
+			
+			if (key_action_pressed) && (!float) && (key_down) && (can_use_ability) && (!fighter_kick) && (!place_meeting(x, y+1, obj_solid))
+			{
+				fighter_kick = true
+			}
+			
+			if (fighter_kick)
+			{
+				//sword_drop = true
+				can_turn = false;
+				can_move = false;
+				//can_float = false;
+				can_use_ability = false
+				image_index = 0;
+				//grv = 0;
+				vsp_fall_max = 15
+				vsp = (15 * (sign(current_grv)));
+				hsp_max = 13
+				hsp = 13 * image_xscale
+				//instance_create_depth(x, y, 0, obj_sword_drop_hit)
+				sprite_index = spr_kirb_fighter_kick;
+				spr_idle = spr_kirb_fighter_kick;
+				spr_fall = spr_kirb_fighter_kick;
+				spr_jump = spr_kirb_fighter_kick;
+				spr_run = spr_kirb_fighter_kick;
+				spr_walk = spr_kirb_fighter_kick;
+			}
+			if (fighter_kick) && (key_jump)
+			{
+				fighter_kick = false
+				sprite_index = spr_float_idle_default
+				vsp = key_jump * (vsp_float * -sign(grv));
+				spr_jump = spr_float_default;
+				spr_fall = spr_float_idle_default;
+				can_dash = false;
+				vsp_fall_max = (2.5 * sign(grv));
+				grv = current_grv
+				float = true;
+			}
+			
+			if (fighter_kick) && (place_meeting(x, y+1, obj_solid))
+			{
+				fighter_kick = false
+				//instance_destroy(obj_sword_drop_hit)
+				alarm[0] = 1
+			}
+		break;
 	}
 }
 }

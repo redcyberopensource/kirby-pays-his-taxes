@@ -1,0 +1,1 @@
+spr_hint = spr_hint_controls;

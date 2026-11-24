@@ -48,6 +48,10 @@ smash_jab = false;
 smash_hammer = false;
 smash_spin = false;
 
+fighter_punch = false;
+fighter_spin = false;
+fighter_kick = false;
+
 mouth_full = false;
 dash_counter = 0;
 

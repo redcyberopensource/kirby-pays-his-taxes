@@ -13,7 +13,7 @@
   "name":"bgm_world_4_miniboss",
   "parent":{
     "name":"World 4",
-    "path":"folders/Sounds/BGM/World 4.yy",
+    "path":"folders/Sounds/BGM/Main Worlds/World 4.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

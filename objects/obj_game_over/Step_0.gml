@@ -29,7 +29,8 @@ if (keyboard_check_pressed(ord("Z")) || gamepad_button_check_pressed(0, gp_face1
 	}
 }
 
-if (global.lives < 0)
+if (global.lives <= 0)
 {
 	global.lives = 3
+	global.hp = 6;
 }

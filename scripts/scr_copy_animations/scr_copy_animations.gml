@@ -1,5 +1,5 @@
 function copy_animations(){
-	//Switch animations
+//Switch animations
 switch global.powerup
 {
 	case 0:
@@ -110,6 +110,17 @@ switch global.powerup
 		spr_float_default = spr_kirb_ufo;
 		spr_float_idle_default = spr_kirb_ufo;
 		spr_float_halt_default = spr_kirb_ufo;
+	break;
+	
+	case 10:
+		spr_fall_default = spr_kirb_fighter_fall;
+		spr_jump_default = spr_kirb_fighter_jump;
+		spr_idle_default = spr_kirb_fighter_idle;
+		spr_walk_default = spr_kirb_fighter_walk;
+		spr_run_default = spr_kirb_fighter_run;
+		spr_float_default = spr_kirb_fighter_float;
+		spr_float_idle_default = spr_kirb_fighter_float_idle;
+		spr_float_halt_default = spr_kirby_fighter_float_halt;
 	break;
 }
 }

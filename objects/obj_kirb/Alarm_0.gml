@@ -14,6 +14,7 @@ instance_destroy(obj_fire_burning_hit)
 instance_destroy(obj_sword_slash_hit)
 instance_destroy(obj_sword_upwards_hit)
 instance_destroy(obj_smash_spin_hitbox);
+instance_destroy(obj_fighter_shoryuken_hit);
 acc = 0.2
 grv = current_grv;
 cutter_dash = false;
@@ -27,6 +28,9 @@ ninja_dash = false;
 smash_jab = false;
 smash_hammer = false;
 smash_spin = false;
+fighter_punch = false;
+fighter_spin = false;
+fighter_kick = false;
 image_angle = 0;
 rot = 0;
 if (room = rm_crack_screen) instance_destroy()

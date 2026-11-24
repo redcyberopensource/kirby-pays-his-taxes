@@ -1,0 +1,12 @@
+spd = 4;
+tint = 255;
+tint_spd = 5;
+ang_radius = 0;
+y_radius = 0;
+yscale_spd = 0;
+alpha_spd = 0;
+draw_hint = false;
+hint_y = 880
+hint_target_y = 20;
+play_sound = true;
+spr_hint = -1

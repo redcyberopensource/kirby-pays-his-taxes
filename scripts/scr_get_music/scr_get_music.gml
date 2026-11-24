@@ -25,6 +25,7 @@ function get_music(){
 			global.current_music = bgm_options
 		break;
 		
+		//World 1
 		case rm_hub_1:
 			audio_stop_all()
 			global.current_music = bgm_hub_1
@@ -85,6 +86,19 @@ function get_music(){
 		case rm_level_0_4:
 			if (global.current_music != bgm_boss_1) audio_stop_all()
 			global.current_music = bgm_boss_1
+		break;
+		
+		//Bonus World 1
+		case rm_hub_b1:
+			audio_stop_all()
+			global.current_music = bgm_hub_b1;
+		break;
+		
+		case rm_level_b0_1:
+		case rm_level_b0_2:
+		case rm_level_b0_3:
+			if (global.current_music != bgm_world_b1) audio_stop_all()
+			global.current_music = bgm_world_b1;
 		break;
 	}
 }

@@ -14,3 +14,9 @@ if (global.powerup = 6)
 	shuriken.hspeed = image_xscale * 8
 	shuriken.dir = -image_xscale
 }
+if (global.powerup = 10)
+{
+	var hadouken = instance_create_depth(x, y, 0, obj_hadouken);
+	hadouken.hspeed = image_xscale * 8;
+	hadouken.dir = -image_xscale
+}

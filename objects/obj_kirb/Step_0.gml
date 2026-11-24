@@ -132,7 +132,7 @@ if (global.float_hold)
 		vsp = (vsp_float_held * -sign(grv));
 	}
 }
-else if (key_jump) && (!place_meeting(x, y+sign(grv), obj_solid)) && (global.powerup = 9)
+if (key_jump) && (!place_meeting(x, y+sign(grv), obj_solid)) && (global.powerup = 9)
 {
 	vsp = key_jump * (vsp_jump * -sign(grv));
 	//spr_jump = spr_kirb_jump;
@@ -415,44 +415,7 @@ copy_animations()
 //Discard ability
 if (key_discard_ability) && (!mouth_full) && (!float)
 {
-	switch (global.powerup)
-	{
-		case 1:
-			instance_create_depth(x, y, 0, obj_star_fire)
-		break;
-		
-		case 2:
-			instance_create_depth(x, y, 0, obj_star_cutter)
-		break;
-		
-		case 3:
-			instance_create_depth(x, y, 0, obj_star_bomb)
-		break;
-		
-		case 4:
-			instance_create_depth(x, y, 0, obj_star_sword)
-		break;
-		
-		case 5:
-			instance_create_depth(x, y, 0, obj_star_wheel)
-		break;
-		
-		case 6:
-			instance_create_depth(x, y, 0, obj_star_ninja)
-		break;
-		
-		case 7:
-			instance_create_depth(x, y, 0, obj_star_v)
-		break;
-		
-		case 8:
-			instance_create_depth(x, y, 0, obj_star_smash)
-		break;
-		
-		case 9:
-			instance_create_depth(x, y, 0, obj_kirb_ufo_empty)
-		break;
-	}
+	get_ability_stars();
 	
 	global.powerup = 0;
 	spr_fall = spr_kirb_fall;
@@ -470,45 +433,7 @@ if (key_discard_ability) && (!mouth_full) && (!float)
 //Hurt
 if ((place_meeting(x, y, par_enemy)) || (place_meeting(x, y, par_hazard))) && (can_hurt) && (global.hp > 0)
 {
-	switch (global.powerup)
-	{
-		case 1:
-			instance_create_depth(x, y, 0, obj_star_fire)
-			with obj_flamethrower instance_destroy()
-		break;
-		
-		case 2:
-			instance_create_depth(x, y, 0, obj_star_cutter)
-		break;
-		
-		case 3:
-			instance_create_depth(x, y, 0, obj_star_bomb)
-		break;
-		
-		case 4:
-			instance_create_depth(x, y, 0, obj_star_sword)
-		break;
-		
-		case 5:
-			instance_create_depth(x, y, 0, obj_star_wheel)
-		break;
-		
-		case 6:
-			instance_create_depth(x, y, 0, obj_star_ninja)
-		break;
-		
-		case 7:
-			instance_create_depth(x, y, 0, obj_star_v)
-		break;
-		
-		case 8:
-			instance_create_depth(x, y, 0, obj_star_smash)
-		break;
-		
-		case 9:
-			instance_create_depth(x, y, 0, obj_kirb_ufo_empty)
-		break;
-	}
+	get_ability_stars();
 	
 	mouth_full = false;
 	float = false;
@@ -560,7 +485,7 @@ if (place_meeting(x, y, par_instakill)) && (can_hurt)
 if (global.lives < 0)
 {
 	with obj_game_hud instance_destroy()
-	room_goto(rm_game_over)
+	game_over();
 }
 
 //Animation
