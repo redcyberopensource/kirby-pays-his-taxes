@@ -8,3 +8,9 @@ slash_speed = 7;
 
 hp = 100
 can_hurt = true
+
+rotate = 0;
+
+jump = true;
+
+alarm[0] = 60
