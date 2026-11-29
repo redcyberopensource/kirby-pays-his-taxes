@@ -1,4 +1,4 @@
-image_angle += rotate
+angle += rotate
 
 vsp += grv
 
@@ -29,7 +29,7 @@ switch(state)
 		hsp = 0;
 		sprite_index = spr_nob_idle
 		rotate = 0;
-		image_angle = 0;
+		angle = 0;
 	break;
 	
 	case 1:
@@ -41,11 +41,21 @@ switch(state)
 	break;
 	
 	case 2:
-	sprite_index = spr_nob_tpose
+		sprite_index = spr_nob_tpose
 		can_hurt = false;
-		vsp = -5;
 		rotate = 12;
-		hsp = -image_xscale*10
-		if (alarm[1] < 0) alarm[1] = 30
+		if (alarm[1] < 0) 
+		{
+			vsp = -5;
+			hsp = -image_xscale*random_range(0, 10)
+			alarm[1] = 50
+			alarm[2] = 30
+		}
+	break;
+	
+	case 3:
+		sprite_index = spr_nob_throw
+		if (alarm[3] < 0) alarm[3] = 6
+		if (alarm[0] < 0) alarm[0] = 50
 	break;
 }

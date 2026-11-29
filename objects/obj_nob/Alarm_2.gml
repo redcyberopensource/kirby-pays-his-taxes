@@ -1,0 +1,1 @@
+make_circle(x, y, 0, 5, 6, obj_nob_ball)
