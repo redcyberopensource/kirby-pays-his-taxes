@@ -287,6 +287,8 @@
     {"id":{"name":"obj_bomb","path":"objects/obj_bomb/obj_bomb.yy",},},
     {"id":{"name":"obj_bone_nasa","path":"objects/obj_bone_nasa/obj_bone_nasa.yy",},},
     {"id":{"name":"obj_boomerang","path":"objects/obj_boomerang/obj_boomerang.yy",},},
+    {"id":{"name":"obj_boss_blocker_left","path":"objects/obj_boss_blocker_left/obj_boss_blocker_left.yy",},},
+    {"id":{"name":"obj_boss_blocker_right","path":"objects/obj_boss_blocker_right/obj_boss_blocker_right.yy",},},
     {"id":{"name":"obj_boss_door","path":"objects/obj_boss_door/obj_boss_door.yy",},},
     {"id":{"name":"obj_boss_explosion","path":"objects/obj_boss_explosion/obj_boss_explosion.yy",},},
     {"id":{"name":"obj_bronto_burt_suck","path":"objects/obj_bronto_burt_suck/obj_bronto_burt_suck.yy",},},

@@ -1,1 +1,1 @@
-state = 3;
+state = irandom_range(1, 3);

@@ -30,6 +30,8 @@ switch(state)
 		sprite_index = spr_nob_idle
 		rotate = 0;
 		angle = 0;
+		if (alarm[0] < 0) alarm[0] = 30;
+		can_throw = true;
 	break;
 	
 	case 1:
@@ -46,16 +48,36 @@ switch(state)
 		rotate = 12;
 		if (alarm[1] < 0) 
 		{
+			random_num = irandom_range(0, 10)
 			vsp = -5;
-			hsp = -image_xscale*random_range(0, 10)
 			alarm[1] = 50
 			alarm[2] = 30
 		}
+		
+		hsp = -image_xscale*random_num
 	break;
 	
 	case 3:
-		sprite_index = spr_nob_throw
-		if (alarm[3] < 0) alarm[3] = 6
-		if (alarm[0] < 0) alarm[0] = 50
-	break;
+		sprite_index = spr_nob_throw;
+        if (can_throw) {
+            alarm[3] = 6;
+            can_throw = false;
+        }
+        if (alarm[1] < 0) alarm[1] = 10;
+        break;
+}
+
+if (place_meeting(x, y, obj_boss_blocker_left))
+{
+	image_xscale = 1;
+}
+
+if (place_meeting(x, y, obj_boss_blocker_right))
+{
+	image_xscale = -1;
+}
+
+if (hp <= 0)
+{
+	instance_destroy();
 }

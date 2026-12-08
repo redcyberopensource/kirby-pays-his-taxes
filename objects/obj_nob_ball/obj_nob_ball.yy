@@ -9,7 +9,10 @@
     "name":"nob",
     "path":"folders/Objects/Bosses/nob.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"par_instakill",
+    "path":"objects/par_instakill/par_instakill.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

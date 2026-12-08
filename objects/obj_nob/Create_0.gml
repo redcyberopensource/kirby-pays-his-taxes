@@ -13,5 +13,10 @@ angle = 0;
 rotate = 0;
 
 jump = true;
+can_throw = true;
+
+random_num = 0;
+
+can_hurt = true;
 
 alarm[0] = 60
