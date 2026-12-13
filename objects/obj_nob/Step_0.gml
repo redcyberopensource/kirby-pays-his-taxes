@@ -79,5 +79,7 @@ if (place_meeting(x, y, obj_boss_blocker_right))
 
 if (hp <= 0)
 {
+	camera_set_view_target(view_camera[0], obj_kirb);
+	instance_destroy(obj_solid_2)
 	instance_destroy();
 }

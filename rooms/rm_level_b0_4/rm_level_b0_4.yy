@@ -17,6 +17,7 @@
     {"name":"inst_43D601E2","path":"rooms/rm_level_b0_4/rm_level_b0_4.yy",},
     {"name":"inst_7512A10C","path":"rooms/rm_level_b0_4/rm_level_b0_4.yy",},
     {"name":"inst_65EF6C3E","path":"rooms/rm_level_b0_4/rm_level_b0_4.yy",},
+    {"name":"inst_1736D0CE","path":"rooms/rm_level_b0_4/rm_level_b0_4.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -32,6 +33,7 @@
         {"$GMRInstance":"v1","%Name":"inst_43D601E2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43D601E2","objectId":{"name":"obj_boss_blocker_right","path":"objects/obj_boss_blocker_right/obj_boss_blocker_right.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":13.0,"x":320.0,"y":0.0,},
         {"$GMRInstance":"v1","%Name":"inst_7512A10C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7512A10C","objectId":{"name":"obj_ninja_essence","path":"objects/obj_ninja_essence/obj_ninja_essence.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":192.0,},
         {"$GMRInstance":"v1","%Name":"inst_65EF6C3E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65EF6C3E","objectId":{"name":"obj_fighter_essence","path":"objects/obj_fighter_essence/obj_fighter_essence.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":192.0,},
+        {"$GMRInstance":"v1","%Name":"inst_1736D0CE","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1736D0CE","objectId":{"name":"obj_goal_door","path":"objects/obj_goal_door/obj_goal_door.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1568.0,"y":224.0,},
       ],"layers":[],"name":"Instances_2","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRSpriteGraphic":"","%Name":"graphic_314DAE2C","animationSpeed":1.0,"colour":4278196556,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_314DAE2C","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":15.0,"spriteId":{"name":"spr_white_square_for_sfoth","path":"sprites/spr_white_square_for_sfoth/spr_white_square_for_sfoth.yy",},"x":0.0,"y":288.0,},

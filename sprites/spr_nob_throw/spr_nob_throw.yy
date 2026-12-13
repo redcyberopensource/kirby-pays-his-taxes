@@ -1,10 +1,10 @@
 {
   "$GMSprite":"",
   "%Name":"spr_nob_throw",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":63,
-  "bbox_left":4,
-  "bbox_right":47,
+  "bbox_left":20,
+  "bbox_right":37,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,

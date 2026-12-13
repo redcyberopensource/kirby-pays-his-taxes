@@ -32,5 +32,5 @@
     "path":"sprites/spr_trigger_red/spr_trigger_red.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

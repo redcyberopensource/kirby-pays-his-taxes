@@ -1,1 +1,1 @@
-depth = 5;
+depth = layer_get_depth(layer) + 5;
