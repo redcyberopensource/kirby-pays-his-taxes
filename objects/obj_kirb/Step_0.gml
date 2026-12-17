@@ -344,35 +344,38 @@ else if (place_meeting(x, y, obj_gravity_portal))
 
 
 if place_meeting(x, y, par_enemy_suck)
-{
-	can_hurt = false;
-	alarm[3] = 10;
-	mouth_full = true;
-	can_play_inhale = false;
-	instance_destroy(obj_particle_suck)
-	audio_stop_sound(snd_kirb_inhale)
-	audio_stop_sound(snd_kirb_inhale_1)
-	can_float = false;
-	can_move = true;
-	can_dash = false;
-	can_turn = true;
-	spr_idle_default = spr_kirb_inhaled_idle;
-	spr_walk_default = spr_kirb_inhaled_walk;
-	spr_run_default = spr_kirb_inhaled_walk;
-	spr_jump_default = spr_kirb_inhaled_jump;
-	spr_fall_default = spr_kirb_inhaled_fall;
-	spr_idle = spr_kirb_inhaled_idle;
-	spr_walk = spr_kirb_inhaled_walk;
-	spr_run = spr_kirb_inhaled_walk;
-	spr_jump = spr_kirb_inhaled_jump;
-	spr_fall = spr_kirb_inhaled_fall;
-	with par_enemy_suck
+{	
+	with (instance_place(x, y, par_enemy_suck)) {
+		instance_destroy();
+	}
+	
+	if (!instance_exists(par_enemy_suck))
 	{
-		instance_destroy()
+		can_hurt = false;
+		alarm[3] = 10;
+		mouth_full = true;
+		can_play_inhale = false;
+		instance_destroy(obj_particle_suck)
+		audio_stop_sound(snd_kirb_inhale)
+		audio_stop_sound(snd_kirb_inhale_1)
+		can_float = false;
+		can_move = true;
+		can_dash = false;
+		can_turn = true;
+		spr_idle_default = spr_kirb_inhaled_idle;
+		spr_walk_default = spr_kirb_inhaled_walk;
+		spr_run_default = spr_kirb_inhaled_walk;
+		spr_jump_default = spr_kirb_inhaled_jump;
+		spr_fall_default = spr_kirb_inhaled_fall;
+		spr_idle = spr_kirb_inhaled_idle;
+		spr_walk = spr_kirb_inhaled_walk;
+		spr_run = spr_kirb_inhaled_walk;
+		spr_jump = spr_kirb_inhaled_jump;
+		spr_fall = spr_kirb_inhaled_fall;
 	}
 }
 
-if (mouth_full) && (key_down_pressed)
+if (mouth_full) && (key_down_pressed) && (!instance_exists(par_enemy_suck))
 {
 	can_use_ability = true;
 	spr_idle = spr_kirb_swallow;
